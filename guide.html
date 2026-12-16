@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>League guide | LigaDesk</title>
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+        <div class="top container">
+            <a class="logo" href="index.html">LigaDesk</a>
+            <span>LaLiga 2026–27</span>
+            <button class="btn btn-outline-light btn-sm" id="menu" aria-controls="links" aria-expanded="false">Menu</button>
+        </div>
+        <nav id="links" class="container">
+            <a href="index.html">Overview</a>
+            <a href="standings.html">Standings</a>
+            <a href="stats.html">Statistics</a>
+            <a href="fixtures.html">Fixtures</a>
+            <a href="results.html">Results</a>
+            <a href="clubs.html">Clubs</a>
+            <a href="players.html">Players</a>
+            <a href="register.html">Register player</a>
+            <a href="squads.html">Squads</a>
+            <a href="schedule.html">Schedule match</a>
+            <a href="scores.html">Score desk</a>
+            <a href="guide.html" class="current" aria-current="page">League guide</a>
+        </nav>
+    </header>
+    <main class="container" id="main">
+        <div class="titlebar">
+            <h1>League guide</h1>
+            <a class="more" href="index.html">Overview</a>
+        </div>
+        <p id="message" role="status"></p>
+        <div class="row">
+            <div class="col-12 col-lg-6 mb-3">
+                <section class="box p-3 help">
+                    <h2>How this league works</h2>
+                    <h3>1. Build a squad</h3>
+                    <p>Add a club under <a href="clubs.html">Clubs</a>, then register a player or move an existing player under <a href="squads.html">Squads</a>.</p>
+                    <h3>2. Play a match</h3>
+                    <p>Schedule a fixture, open it under <a href="fixtures.html">Fixtures</a> and enter the final score. To correct a score, select it in <a href="results.html">Results</a>.</p>
+                    <h3>3. Check the table</h3>
+                    <p>A win earns three points, a draw one and a loss none. Ties use goal difference, then goals scored, then registration order. These are simplified practice rules.</p>
+                    <h3>4. Test a points target</h3>
+                    <p>Open <a href="stats.html">Statistics</a> to compare clubs. Pick a team and set its wins and draws in the remaining fixtures. The points calculator leaves saved scores untouched.</p>
+                </section>
+            </div>
+            <div class="col-12 col-lg-6 mb-3">
+                <aside class="box note p-3">
+                    <h2>Practice data</h2>
+                    <p>The sample starts with 20 clubs and 609 players from <a href="https://www.laliga.com/en-GB/laliga-easports/clubs">LaLiga’s 2026–27 club statistics</a>. Names and numbers are a snapshot, including reserve players listed by the league.</p>
+                    <p>The four rounds and scores are simulated. Edits stay in this browser. This version uses a separate save from the old eight-club demo.</p>
+                    <p>Restoring the sample replaces all your saved changes.</p>
+                    <label><input type="checkbox" id="confirm"> Discard my changes</label>
+                    <button class="btn btn-success mt-3" id="restore">Restore sample</button>
+                </aside>
+            </div>
+        </div>
+        <footer>LaLiga 2026–27 · Simulated fixtures and scores · Madrid time</footer>
+    </main>
+    <script src="js/data.js"></script>
+    <script src="js/common.js"></script>
+    <script>
+        get("restore").addEventListener("click", function () {
+            if (!get("confirm").checked) {
+                message("Tick the box before restoring the sample.", true);
+                return;
+            }
+            league = sample;
+            if (saveLeague()) {
+                get("confirm").checked = false;
+                message("Sample league restored.", false);
+            }
+        });
+    </script>
+</body>
+</html>

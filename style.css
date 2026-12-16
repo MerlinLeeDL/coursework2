@@ -1,0 +1,545 @@
+body
+{
+    font-family: Arial, sans-serif;
+    background-color: #f6f7f6;
+    color: #252a27;
+}
+
+h1, h2, h3, p
+{
+    margin: 0;
+}
+
+h1
+{
+    font-size: 26px;
+}
+
+h2
+{
+    font-size: 19px;
+}
+
+h3
+{
+    font-size: 16px;
+    margin-top: 18px;
+}
+
+a, .shirt, .W
+{
+    color: #195b39;
+}
+
+a:hover
+{
+    color: #123d28;
+}
+
+.muted, .when, footer, small, .D
+{
+    color: #59615c;
+    font-size: 14px;
+}
+
+footer
+{
+    margin: 18px 0;
+    padding-top: 14px;
+    border-top: 1px solid #cbd4cd;
+}
+
+.box
+{
+    background-color: white;
+    border: 1px solid #cbd4cd;
+}
+
+.titlebar, .section-heading
+{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.titlebar
+{
+    margin: 24px 0 18px 0;
+}
+
+.titlebar h1, .section-heading h2
+{
+    margin-right: auto;
+}
+
+.more, .action, .card b
+{
+    font-size: 14px;
+    text-decoration: underline;
+}
+
+.note p, .help p
+{
+    margin: 8px 0 16px 0;
+}
+
+header, .btn-success
+{
+    color: white;
+    background-color: #225c3c;
+    border-color: #225c3c;
+}
+
+.btn-success:hover
+{
+    background-color: #153f29;
+    border-color: #153f29;
+}
+
+.top, nav
+{
+    display: flex;
+    align-items: center;
+}
+
+.top
+{
+    padding-top: 13px;
+    padding-bottom: 13px;
+}
+
+.logo
+{
+    margin-right: auto;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+nav
+{
+    border-top: 1px solid #679079;
+}
+
+nav a
+{
+    margin: 0 auto;
+    padding: 11px 4px;
+    font-size: 15px;
+}
+
+header a, header a:hover
+{
+    color: white;
+}
+
+.current
+{
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+#menu, .hint
+{
+    display: none;
+}
+
+.skip
+{
+    position: absolute;
+    left: -1000px;
+}
+
+.skip:focus
+{
+    left: 5px;
+    top: 5px;
+    padding: 8px;
+    background-color: white;
+}
+
+a:focus, .table-responsive:focus
+{
+    outline: 3px solid #d38719;
+}
+
+label
+{
+    font-size: 15px;
+    font-weight: bold;
+}
+
+form label
+{
+    display: block;
+    margin: 14px 0 5px 0;
+}
+
+.filters
+{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.filters label
+{
+    margin: 0;
+}
+
+.filters select
+{
+    min-width: 165px;
+}
+
+#addClub label, #addClub button
+{
+    min-width: 98px;
+}
+
+.scoreline input
+{
+    font-size: 20px;
+    text-align: center;
+}
+
+#scores .muted, #current
+{
+    margin-top: 12px;
+}
+
+.preview
+{
+    color: #865005;
+}
+
+#projection
+{
+    font-weight: bold;
+    color: #195b39;
+}
+
+.cards
+{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(238px, 1fr));
+    gap: 18px;
+    margin-top: 18px;
+}
+
+.card
+{
+    gap: 10px;
+    color: #252a27;
+}
+
+.person, .club
+{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.club, .person div, .alert
+{
+    overflow: auto;
+}
+
+.badge
+{
+    min-width: 38px;
+    padding: 5px;
+    background-color: #e6ede8;
+    color: #265538;
+    font-size: 13px;
+}
+
+.shirt
+{
+    min-width: 30px;
+    font-size: 18px;
+}
+
+.person small
+{
+    display: block;
+}
+
+#roster .person
+{
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #dbe2dc;
+}
+
+.pageControls
+{
+    display: flex;
+    align-items: center;
+    margin-top: 16px;
+    font-size: 14px;
+}
+
+#range
+{
+    margin: 0 auto;
+}
+
+#roster, .pastGames
+{
+    height: 480px;
+    overflow: auto;
+}
+
+#roster:focus, .pastGames:focus
+{
+    outline: 3px solid #d38719;
+}
+
+.next, .versus, .game, .pair
+{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.next
+{
+    background-color: #eaf3ec;
+}
+
+.versus
+{
+    margin: 0 auto;
+    font-size: 18px;
+}
+
+.versus .club
+{
+    font-weight: bold;
+}
+
+.game
+{
+    padding: 16px;
+    border-top: 1px solid #e0e4e0;
+    color: #252a27;
+}
+
+.game:hover, .card:hover
+{
+    background-color: #f1f6f2;
+    text-decoration: none;
+}
+
+.game .when, .game .action
+{
+    min-width: 105px;
+}
+
+.game .action
+{
+    text-align: right;
+}
+
+.pair
+{
+    width: 100%;
+    justify-content: center;
+}
+
+.pair .club
+{
+    width: 44%;
+}
+
+.pair .host
+{
+    display: block;
+    text-align: right;
+}
+
+.host .badge
+{
+    float: right;
+    margin-left: 8px;
+}
+
+.pair b
+{
+    min-width: 50px;
+    text-align: center;
+}
+
+.home .game
+{
+    display: block;
+    text-align: center;
+    padding: 9px;
+}
+
+.home .pair
+{
+    font-size: 15px;
+    margin-top: 4px;
+}
+
+.home .action
+{
+    display: none;
+}
+
+.table
+{
+    text-align: center;
+    font-size: 15px;
+}
+
+.table th
+{
+    background-color: #edf1ee;
+    font-size: 14px;
+}
+
+.clubColumn
+{
+    text-align: left;
+}
+
+.fullTable table
+{
+    min-width: 560px;
+}
+
+#statsTable
+{
+    min-width: 770px;
+}
+
+.result
+{
+    margin: 0 2px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.L
+{
+    color: #a63427;
+}
+
+@media screen and (max-width: 1199px)
+{
+    #menu
+    {
+        display: block;
+        margin-left: auto;
+    }
+
+    nav
+    {
+        display: none;
+    }
+
+    .open
+    {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(146px, 1fr));
+    }
+}
+
+@media screen and (max-width: 991px)
+{
+    .next, .game
+    {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .game .action
+    {
+        text-align: center;
+    }
+
+    .hint
+    {
+        display: block;
+        padding: 0 16px 10px 16px;
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 767px)
+{
+    h1, .logo
+    {
+        font-size: 21px;
+    }
+
+    .top span
+    {
+        font-size: 14px;
+    }
+
+    .filters, .titlebar, .section-heading
+    {
+        display: block;
+    }
+
+    .filters .form-control
+    {
+        margin: 5px 0 12px 0;
+    }
+
+    .titlebar h1, .section-heading h2
+    {
+        margin-bottom: 8px;
+    }
+
+    .versus, .pair, .home .pair
+    {
+        gap: 5px;
+        font-size: 14px;
+    }
+
+    .versus
+    {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .versus .club, .pair .club, .scoreline .club
+    {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        gap: 4px;
+    }
+
+    .versus .club
+    {
+        width: 45%;
+    }
+
+    .host .badge
+    {
+        float: none;
+        margin: 0;
+    }
+
+    .scoreline label
+    {
+        height: 76px;
+        overflow: auto;
+    }
+
+    .table td, .table th
+    {
+        font-size: 14px;
+        padding: 10px 4px;
+    }
+
+    .table .badge
+    {
+        display: none;
+    }
+}

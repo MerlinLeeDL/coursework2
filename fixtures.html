@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fixtures | LigaDesk</title>
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+        <div class="top container">
+            <a class="logo" href="index.html">LigaDesk</a>
+            <span>LaLiga 2026–27</span>
+            <button class="btn btn-outline-light btn-sm" id="menu" aria-controls="links" aria-expanded="false">Menu</button>
+        </div>
+        <nav id="links" class="container">
+            <a href="index.html">Overview</a>
+            <a href="standings.html">Standings</a>
+            <a href="stats.html">Statistics</a>
+            <a href="fixtures.html" class="current" aria-current="page">Fixtures</a>
+            <a href="results.html">Results</a>
+            <a href="clubs.html">Clubs</a>
+            <a href="players.html">Players</a>
+            <a href="register.html">Register player</a>
+            <a href="squads.html">Squads</a>
+            <a href="schedule.html">Schedule match</a>
+            <a href="scores.html">Score desk</a>
+            <a href="guide.html">League guide</a>
+        </nav>
+    </header>
+    <main class="container" id="main">
+        <div class="titlebar">
+            <h1>Fixtures</h1>
+            <a class="btn btn-success" href="schedule.html">Schedule match</a>
+        </div>
+        <p id="message" role="status"></p>
+        <section class="box">
+            <div class="section-heading p-3">
+                <h2>Scheduled matches</h2>
+                <div class="filters">
+                    <label for="filter">Club</label>
+                    <select class="form-control" id="filter"><option value="">All clubs</option></select>
+                </div>
+            </div>
+            <div id="games"></div>
+        </section>
+        <footer>LaLiga 2026–27 · Simulated fixtures and scores · Madrid time</footer>
+    </main>
+    <script src="js/data.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/matches.js"></script>
+    <script>
+        listPage(false);
+    </script>
+</body>
+</html>

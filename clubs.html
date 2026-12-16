@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Football clubs | LigaDesk</title>
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+        <div class="top container">
+            <a class="logo" href="index.html">LigaDesk</a>
+            <span>LaLiga 2026–27</span>
+            <button class="btn btn-outline-light btn-sm" id="menu" aria-controls="links" aria-expanded="false">Menu</button>
+        </div>
+        <nav id="links" class="container">
+            <a href="index.html">Overview</a>
+            <a href="standings.html">Standings</a>
+            <a href="stats.html">Statistics</a>
+            <a href="fixtures.html">Fixtures</a>
+            <a href="results.html">Results</a>
+            <a href="clubs.html" class="current" aria-current="page">Clubs</a>
+            <a href="players.html">Players</a>
+            <a href="register.html">Register player</a>
+            <a href="squads.html">Squads</a>
+            <a href="schedule.html">Schedule match</a>
+            <a href="scores.html">Score desk</a>
+            <a href="guide.html">League guide</a>
+        </nav>
+    </header>
+    <main class="container" id="main">
+        <div class="titlebar">
+            <h1>Football clubs</h1>
+            <a class="btn btn-success" href="squads.html">Manage squads</a>
+        </div>
+        <p id="message" role="status"></p>
+        <form class="box p-3 filters" id="addClub">
+            <label for="name">New club</label>
+            <input class="form-control" id="name" type="text" maxlength="24" placeholder="Club name" required>
+            <button class="btn btn-success">Add club</button>
+        </form>
+        <div class="cards" id="clubs"></div>
+        <footer>LaLiga 2026–27 · Simulated fixtures and scores · Madrid time</footer>
+    </main>
+    <script src="js/data.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/teams.js"></script>
+    <script>
+        setupClubs();
+    </script>
+</body>
+</html>

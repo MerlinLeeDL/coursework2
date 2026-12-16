@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Score desk | LigaDesk</title>
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+        <div class="top container">
+            <a class="logo" href="index.html">LigaDesk</a>
+            <span>LaLiga 2026–27</span>
+            <button class="btn btn-outline-light btn-sm" id="menu" aria-controls="links" aria-expanded="false">Menu</button>
+        </div>
+        <nav id="links" class="container">
+            <a href="index.html">Overview</a>
+            <a href="standings.html">Standings</a>
+            <a href="stats.html">Statistics</a>
+            <a href="fixtures.html">Fixtures</a>
+            <a href="results.html">Results</a>
+            <a href="clubs.html">Clubs</a>
+            <a href="players.html">Players</a>
+            <a href="register.html">Register player</a>
+            <a href="squads.html">Squads</a>
+            <a href="schedule.html">Schedule match</a>
+            <a href="scores.html" class="current" aria-current="page">Score desk</a>
+            <a href="guide.html">League guide</a>
+        </nav>
+    </header>
+    <main class="container" id="main">
+        <div class="titlebar">
+            <h1>Score desk</h1>
+            <a class="more" href="results.html">All results</a>
+        </div>
+        <p id="message" role="status"></p>
+        <div class="row">
+            <div class="col-12 col-lg-6 mb-3">
+                <form class="box p-3" id="scores">
+                    <h2>Full-time score</h2>
+                    <label for="match">Match</label>
+                    <select class="form-control" id="match"></select>
+                    <div class="row scoreline">
+                        <div class="col-6">
+                            <label for="h"><span id="homeName"></span></label>
+                            <input class="form-control" id="h" type="number" min="0" max="99" step="1" required>
+                        </div>
+                        <div class="col-6">
+                            <label for="a"><span id="awayName"></span></label>
+                            <input class="form-control" id="a" type="number" min="0" max="99" step="1" required>
+                        </div>
+                    </div>
+                    <button class="btn btn-success mt-3">Save score</button>
+                    <button type="button" class="btn btn-outline-dark mt-3" id="undo" hidden>Return to fixtures</button>
+                    <p class="muted">Enter both scores to preview the table. Saving again replaces the previous result. Returning a match to fixtures removes its points.</p>
+                </form>
+            </div>
+            <div class="col-12 col-lg-6 mb-3">
+                <section class="box">
+                    <div class="section-heading p-3">
+                        <h2><span id="tableTitle" role="status">Live standings</span></h2>
+                        <a class="more" href="standings.html">Full table</a>
+                    </div>
+                    <div class="table-responsive" id="table" tabindex="0" aria-label="Standings"></div>
+                </section>
+            </div>
+        </div>
+        <footer>LaLiga 2026–27 · Simulated fixtures and scores · Madrid time</footer>
+    </main>
+    <script src="js/data.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/table.js"></script>
+    <script src="js/scores.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Register a player | LigaDesk</title>
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+        <div class="top container">
+            <a class="logo" href="index.html">LigaDesk</a>
+            <span>LaLiga 2026–27</span>
+            <button class="btn btn-outline-light btn-sm" id="menu" aria-controls="links" aria-expanded="false">Menu</button>
+        </div>
+        <nav id="links" class="container">
+            <a href="index.html">Overview</a>
+            <a href="standings.html">Standings</a>
+            <a href="stats.html">Statistics</a>
+            <a href="fixtures.html">Fixtures</a>
+            <a href="results.html">Results</a>
+            <a href="clubs.html">Clubs</a>
+            <a href="players.html">Players</a>
+            <a href="register.html" class="current" aria-current="page">Register player</a>
+            <a href="squads.html">Squads</a>
+            <a href="schedule.html">Schedule match</a>
+            <a href="scores.html">Score desk</a>
+            <a href="guide.html">League guide</a>
+        </nav>
+    </header>
+    <main class="container" id="main">
+        <div class="titlebar">
+            <h1>Register a player</h1>
+            <a class="more" href="players.html">Player profiles</a>
+        </div>
+        <p id="message" role="status"></p>
+        <div class="row">
+            <div class="col-12 col-lg-6 mb-3">
+                <form class="box p-3" id="register">
+                    <label for="name">Full name</label>
+                    <input class="form-control" id="name" type="text" maxlength="32" placeholder="Enter a full name" required>
+                    <label for="club">Club</label>
+                    <select class="form-control" id="club"></select>
+                    <label for="position">Position</label>
+                    <select class="form-control" id="position">
+                        <option>Goalkeeper</option>
+                        <option>Defender</option>
+                        <option>Midfielder</option>
+                        <option>Forward</option>
+                    </select>
+                    <label for="number">Shirt number</label>
+                    <input class="form-control" id="number" type="number" min="1" max="99" step="1" required>
+                    <button class="btn btn-success mt-3">Register player</button>
+                </form>
+            </div>
+            <div class="col-12 col-lg-6 mb-3">
+                <aside class="box note p-3">
+                    <h2>Squad rules</h2>
+                    <p>Use a unique player name and a shirt number from 1 to 99. Two players may wear the same number at different clubs.</p>
+                    <a class="more" href="squads.html">Move an existing player</a>
+                </aside>
+            </div>
+        </div>
+        <footer>LaLiga 2026–27 · Simulated fixtures and scores · Madrid time</footer>
+    </main>
+    <script src="js/data.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/teams.js"></script>
+    <script>
+        setupRegistration();
+    </script>
+</body>
+</html>

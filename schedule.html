@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Schedule a match | LigaDesk</title>
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+        <div class="top container">
+            <a class="logo" href="index.html">LigaDesk</a>
+            <span>LaLiga 2026–27</span>
+            <button class="btn btn-outline-light btn-sm" id="menu" aria-controls="links" aria-expanded="false">Menu</button>
+        </div>
+        <nav id="links" class="container">
+            <a href="index.html">Overview</a>
+            <a href="standings.html">Standings</a>
+            <a href="stats.html">Statistics</a>
+            <a href="fixtures.html">Fixtures</a>
+            <a href="results.html">Results</a>
+            <a href="clubs.html">Clubs</a>
+            <a href="players.html">Players</a>
+            <a href="register.html">Register player</a>
+            <a href="squads.html">Squads</a>
+            <a href="schedule.html" class="current" aria-current="page">Schedule match</a>
+            <a href="scores.html">Score desk</a>
+            <a href="guide.html">League guide</a>
+        </nav>
+    </header>
+    <main class="container" id="main">
+        <div class="titlebar">
+            <h1>Schedule a match</h1>
+            <a class="more" href="fixtures.html">View fixtures</a>
+        </div>
+        <p id="message" role="status"></p>
+        <div class="row">
+            <div class="col-12 col-lg-6 mb-3">
+                <form class="box p-3" id="schedule">
+                    <label for="home">Home club</label>
+                    <select class="form-control" id="home"></select>
+                    <label for="away">Away club</label>
+                    <select class="form-control" id="away"></select>
+                    <label for="date">Match date</label>
+                    <input class="form-control" id="date" type="date" min="2026-08-01" max="2027-06-30" required>
+                    <label for="time">Kick-off time (Madrid)</label>
+                    <input class="form-control" id="time" type="time" required>
+                    <button class="btn btn-success mt-3">Schedule match</button>
+                </form>
+            </div>
+            <div class="col-12 col-lg-6 mb-3">
+                <aside class="box note p-3">
+                    <h2>Before kick-off</h2>
+                    <p>Choose two different clubs. Each club can play once per day, from 1 August 2026 to 30 June 2027. New fixtures appear in date order.</p>
+                    <a class="more" href="clubs.html">Check the club list</a>
+                </aside>
+            </div>
+        </div>
+        <footer>LaLiga 2026–27 · Simulated fixtures and scores · Madrid time</footer>
+    </main>
+    <script src="js/data.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/schedule.js"></script>
+</body>
+</html>
